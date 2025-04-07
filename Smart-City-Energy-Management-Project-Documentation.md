@@ -1,7 +1,9 @@
 # 1. Smart City Energy Management System
 # 1.1 Summary
 
-**Park&Charge** is a platform that enables owners to offer their charging stations for electric cars for use in a certain time interval and for a fixed amount of money. Owners of electric cars can search for available charging stations for a particular time interval. If a free charging station is found, it can be booked for the amount of money offered in the searched time interval. It can then no longer be booked by other users of the platform during the same time interval.
+**Smart City Energy Management System** leverages digital technologies to monitor, analyze, and optimize energy usage across urban areas. It offers a centralized view of residential heating sources—including gas, electricity, and heat pumps—providing valuable insights for both city planners and citizens. 
+The platform, designed as a cloud-based solution using microservice architecture, enables city planners to access detailed energy data at the household level and aggregated metrics at neighborhood or district levels. This supports data-driven decisions for infrastructure planning, sustainability initiatives, and policy formulation.
+Citizens benefit from transparency and engagement by accessing neighborhood-level heating data and contributing by updating their home's heating system information, fostering a collaborative approach to energy efficiency and smart city development..
 
 The Platform is a microservice, developed using **Springboot Framework**, **Java** and uses **PostgreSQL** Database for data persistence. 
 
@@ -9,70 +11,70 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 # 1.2.1 Functional requirements
 
 **R1**
-- Requirement: Charge Station Owner Registration
-- Description: The platform enables the registration of charge station owners with the necessary details like - name, email ID and telephone number.
+- Requirement: User Registration
+- Description: The platform enables the registration of city planners and citizens with the necessary details like - name, email ID and telephone number.
 - Priority: High
-- Actor: Charge Station Owners
+- Actor: City Planners, Citizens
 
 **R2**
-- Requirement: Electric Car Owner Registration
-- Description: The platform enables the registration of electric car owners with the necessary details like - name, email ID, telephone number, car model, car type, car number and payment method.
+- Requirement: User Authentication
+- Description: The platform enables the authentication of city planners and citizens to log in based on roles.
 - Priority: High
-- Actor: Electric Car Owner
+- Actor: City Planners, Citizens
 
 **R3**
-- Requirement: Add charge station details
-- Description: The platform enables the owners to create, update, view and delete the charge station details on the platform (number of units, charge station location, charge station leasing period and charge station base price per usage).
+- Requirement: Add Residential Building and Heating source details
+- Description: The platform enables the city planners to add new residential buildings with associated heating sources (gas, electricity, heat pumps, etc.).
 - Priority: High
-- Actor: Charge Station Owner
+- Actor: City Planners
 
 **R4**
-- Requirement: Enable viewing of current status
-- Description: The platform enables owners of charging stations to view the current status of their charging stations whether the station is in use or not ("in use - yes/no").
+- Requirement: Edit Residential Building and Heating source details
+- Description: The platform enables city planners to update or delete residential building and heating system data.
 - Priority: Medium
-- Actor: Charge Station Owner
+- Actor: City Planners
 
 **R5**
-- Requirement: Enable Adding of charge stations for a particular period
-- Description: The platform enables charge station owners to offer their charging stations for use at a particular time and amount of money.
+- Requirement: Enable Viewing of energy consumption for individual building
+- Description: The platform enables city planners and citizens to view detailed energy consumption and heat source data at an individual building level.
 - Priority: High
-- Actor: Charge Station Owner
+- Actor: City Planners, Citizens
 
 **R6**
-- Requirement: Enable Search for available charging station
-- Description: The platform enables car owners to search for available charging stations.
-- Priority: High
-- Actor: Electric Car Owner
+- Requirement: Enable Viewing neighborhood-level heating system distribution
+- Description: The platform enables city planners to view neighborhood, regional heating consumption data for city planners.
+- Priority: Medium
+- Actor: City Planners
 
 **R7**
-- Requirement: Enable booking available charge station
-- Description: The platform enables car owners to book available charging stations within a certain time interval.
+- Requirement: Enable energy consumption reports (UI)
+- Description: The platform enables city planners and citizens to generate reports and visualizations on energy usage.
 - Priority: High
-- Actor: Electric Car Owner
+- Actor: City Planners, Citizens
 
 **R8**
-- Requirement: Enable viewing statistics
-- Description: The platform enables owners of charging stations to view statistics on the usage of their charging stations. Statistics include data from the last 3 months - Booking Revenue per charge station in last 3 months.
-- Priority: Low
-- Actor: Charge Station Owner
+- Requirement: Add or Edit Heating Source data for individual building
+- Description: The platform enables citizens to add or update heating system information for their own home.
+- Priority: High
+- Actor: Citizens
 
 **R9**
-- Requirement: Enable cancellation of charging process
-- Description: The platform enables owners of charging stations to cancel a charging process that is currently in progress.
+- Requirement: Enable comparison of personal energy usage with neighborhood averages
+- Description: The platform enables citizens to compare personal energy usage with neighborhood averages.
 - Priority: Medium
-- Actor: Charge Station Owner
+- Actor: Citizens
 
 **R10**
-- Requirement: Show available charging stations on a map
-- Description: The platform shows available charge stations based on searched zip code on a map on UI.
+- Requirement: Receive energy optimization recommendations
+- Description: The platform eneables citizens to receive energy optimization recommendations based on real-time data.
 - Priority: Low
-- Actor: Electric Car Owner
+- Actor: Citizens
 
 **R11**
-- Requirement: Payment 
-- Description: After the completion of a charging session, the platform calculates the cost and prompts the electric car owner to complete the payment using their preferred method.
+- Requirement: Enable Data Validation 
+- Description: The platform must ensure data validation to prevent unauthorized changes.
 - Priority: High
-- Actor: Electric Car Owner
+- Actor: City Planners, Citizens
 
 # 1.2.2 Description of the domain concepts (domain model)
 **Domain Model Diagram (Strategic Design)**  
