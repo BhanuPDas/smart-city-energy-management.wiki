@@ -1,7 +1,7 @@
 # 1. Smart City Energy Management System
 # 1.1 Summary
 
-**Smart City Energy Management System** leverages digital technologies to monitor, analyze, and optimize energy usage across urban areas. It offers a centralized view of residential heating sources—including gas, electricity, and heat pumps—providing valuable insights for both city planners and citizens. 
+**Smart City Energy Management System** leverages digital technologies to monitor, analyze, and optimize energy usage across urban areas. It offers a centralized view of residential heating sources—including gas, electricity, and heat pumps—providing valuable insights for city planners and citizens. 
 The platform, designed as a cloud-based solution using microservice architecture, enables city planners to access detailed energy data at the household level and aggregated metrics at neighborhood or district levels. This supports data-driven decisions for infrastructure planning, sustainability initiatives, and policy formulation.
 Citizens benefit from transparency and engagement by accessing neighborhood-level heating data and contributing by updating their home's heating system information, fostering a collaborative approach to energy efficiency and smart city development..
 
@@ -12,7 +12,7 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 
 **R1**
 - Requirement: User Registration
-- Description: The platform enables the registration of city planners and citizens with the necessary details like - name, email ID and telephone number.
+- Description: The platform enables the registration of city planners and citizens with the necessary details like name, email ID and telephone number.
 - Priority: High
 - Actor: City Planners, Citizens
 
@@ -35,14 +35,14 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 - Actor: City Planners
 
 **R5**
-- Requirement: Enable Viewing of energy consumption for individual building
+- Requirement: Enable Viewing of energy consumption for individual buildings
 - Description: The platform enables city planners and citizens to view detailed energy consumption and heat source data at an individual building level.
 - Priority: High
 - Actor: City Planners, Citizens
 
 **R6**
-- Requirement: Enable Viewing neighborhood-level heating system distribution
-- Description: The platform enables city planners to view neighborhood, regional heating consumption data for city planners.
+- Requirement: Enable viewing of neighborhood-level heating system distribution
+- Description: The platform enables city planners to view neighborhood and regional heating consumption data for city planners.
 - Priority: Medium
 - Actor: City Planners
 
@@ -53,7 +53,7 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 - Actor: City Planners, Citizens
 
 **R8**
-- Requirement: Add or Edit Heating Source data for individual building
+- Requirement: Add or Edit Heating Source data for individual buildings
 - Description: The platform enables citizens to add or update heating system information for their own home.
 - Priority: High
 - Actor: Citizens
@@ -66,7 +66,7 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 
 **R10**
 - Requirement: Receive energy optimization recommendations
-- Description: The platform eneables citizens to receive energy optimization recommendations based on real-time data.
+- Description: The platform enables citizens to receive energy optimization recommendations based on real-time data.
 - Priority: Low
 - Actor: Citizens
 
@@ -81,3 +81,24 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 This diagram contains the Bounded Contexts and Context Maps.
 
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/a68549a5-4aae-4e68-aea3-a7bd25a8a61c)
+
+**UML Diagram**
+# 1.2.3 Tactical Designs
+# 1.2.4 Domain Story Telling (Smart City Energy Management)
+# 1.2.5 Class Diagrams
+
+# 1.3 Architecture design
+The architecture diagram for Smart City Energy Management applications is as below:
+
+# 1.4 Implementation
+# 1.4.1 Technologies
+
+The following technologies are used to implement Smart City Energy Management microservices.
+1. **Springboot** (version:3.2.6)
+2. **Java** (version:21)
+3. **Maven** (version:3.9)
+4. **PostgreSQL**
+5. **Docker**
+6. **Thymeleaf**
+
+# 1.4.2 Solution Architecture
