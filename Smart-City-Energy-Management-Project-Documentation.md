@@ -80,8 +80,7 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 **Domain Model Diagram (Strategic Design)**  
 This diagram contains the Bounded Contexts and Context Maps.
 
-![Untitled Diagram drawio](https://github.com/user-attachments/assets/adbdce4e-e269-4a6e-a21e-02cdf1024ad3)
-
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/e0cfcda3-68ea-45d1-9d29-9a05c45d7678)
 
 
 **UML Diagram**
@@ -93,8 +92,7 @@ This diagram contains the Bounded Contexts and Context Maps.
 # 1.3 Architecture design
 The architecture diagram for Smart City Energy Management applications is as below:
 
-![Architecture](https://github.com/user-attachments/assets/92faea65-7c37-493f-98e9-6ff0e38a24d6)
-
+![Architecture](https://github.com/user-attachments/assets/89c864b3-aeac-49a1-9f83-f9bc93a642bc)
 
 
 # 1.4 Implementation
