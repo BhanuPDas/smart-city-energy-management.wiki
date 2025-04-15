@@ -79,6 +79,7 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 # 1.2.2 Description of the domain concepts (domain model)
 **Domain Model Diagram (Strategic Design)**  
 This diagram contains the Bounded Contexts and Context Maps.
+
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/adbdce4e-e269-4a6e-a21e-02cdf1024ad3)
 
 
