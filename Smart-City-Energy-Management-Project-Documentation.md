@@ -80,7 +80,7 @@ The Platform is a microservice, developed using **Springboot Framework**, **Java
 **Domain Model Diagram (Strategic Design)**  
 This diagram contains the Bounded Contexts and Context Maps.
 
-![Untitled Diagram drawio](https://github.com/user-attachments/assets/a68549a5-4aae-4e68-aea3-a7bd25a8a61c)
+![Architecture](https://github.com/user-attachments/assets/c33ab039-6940-4209-976d-e7a1699139d3)
 
 **UML Diagram**
 # 1.2.3 Tactical Designs
