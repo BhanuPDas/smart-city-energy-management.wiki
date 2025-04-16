@@ -85,6 +85,9 @@ This diagram contains the Bounded Contexts and Context Maps.
 
 **UML Diagram**
 
+![Smart City](https://github.com/user-attachments/assets/dffac4f4-852b-4983-aae5-f439e513851f)
+
+
 # 1.2.3 Tactical Designs
 # 1.2.4 Domain Story Telling (Smart City Energy Management)
 # 1.2.5 Class Diagrams
