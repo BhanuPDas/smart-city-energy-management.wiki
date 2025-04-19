@@ -111,4 +111,4 @@ The following technologies are used to implement Smart City Energy Management mi
 
 # 1.4.2 Solution Architecture
 
-![SolutionArchitecture](https://github.com/user-attachments/assets/9a0d2324-7a24-404e-a997-2f121efbfcbf)
+![SolutionArchitecture](https://github.com/user-attachments/assets/c7c8d7c3-0777-4c08-af58-cf4d0616afbb)
