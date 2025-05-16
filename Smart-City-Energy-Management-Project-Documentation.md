@@ -95,7 +95,7 @@ This diagram contains the Bounded Contexts and Context Maps.
 # 1.3 Architecture design
 The architecture diagram for Smart City Energy Management applications is as follows:
 
-![SolutionArchitecture](https://github.com/user-attachments/assets/bed7f176-3d85-4a1f-8409-deec59c0a6e6)
+![Architecture](https://github.com/user-attachments/assets/fd734ce8-ba61-4bf9-8c46-a9c3b0807945)
 
 
 # 1.4 Implementation
@@ -111,4 +111,4 @@ The following technologies are used to implement Smart City Energy Management mi
 
 # 1.4.2 Solution Architecture
 
-![SolutionArchitecture](https://github.com/user-attachments/assets/c7c8d7c3-0777-4c08-af58-cf4d0616afbb)
+![SolutionArchitecture](https://github.com/user-attachments/assets/baf077c4-9ea4-4091-8f3f-300a6e43aabd)
