@@ -102,13 +102,15 @@ The architecture diagram for Smart City Energy Management applications is as fol
 # 1.4.1 Technologies
 
 The following technologies are used to implement Smart City Energy Management microservices.
-1. **Springboot** (version:3.2.6)
+1. **Springboot** (version:3.4.5)
 2. **Java** (version:21)
 3. **Maven** (version:3.9)
-4. **PostgreSQL**
-5. **Docker**
-6. **Thymeleaf**
+4. **PostgreSQL** (version:17.5)
+5. **Typescript**
+6. **Docker**
+7. **Thymeleaf**
 
 # 1.4.2 Solution Architecture
 
-![SolutionArchitecture](https://github.com/user-attachments/assets/baf077c4-9ea4-4091-8f3f-300a6e43aabd)
+![SolutionArchitecture](https://github.com/user-attachments/assets/e3f7515c-a937-4991-b609-e017faf6f7a6)
+
