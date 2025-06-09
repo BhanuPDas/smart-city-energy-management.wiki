@@ -95,6 +95,11 @@ This diagram contains the Bounded Contexts and Context Maps.
 
 # 1.2.5 Class Diagrams
 
+[City Management Service Class Diagram](https://github.com/BhanuPDas/smart-city-energy-management/blob/main/diagrams/city-management-service.png)
+[Energy Management Service Class Diagram](https://github.com/BhanuPDas/smart-city-energy-management/blob/main/diagrams/energy-management-service.png)
+[Energy Optimization Service Class Diagram](https://github.com/BhanuPDas/smart-city-energy-management/blob/main/diagrams/energy-optimization-service.png)
+[Energy Analytics Service Class Diagram](https://github.com/BhanuPDas/smart-city-energy-management/blob/main/diagrams/energy_analytics_service.png)
+
 # 1.3 Architecture design
 The architecture diagram for Smart City Energy Management applications is as follows:
 
