@@ -91,6 +91,9 @@ This diagram contains the Bounded Contexts and Context Maps.
 # 1.2.3 Tactical Designs
 
 ![TacticalDesign](https://github.com/user-attachments/assets/d20d162d-b0ac-4ca3-8691-f8107cfdb4d9)
+![EnergyOptimizationService](https://github.com/user-attachments/assets/5f655979-9f4d-4983-b7eb-22afe837a36c)
+![EnergyOptimizationService](https://github.com/user-attachments/assets/5f655979-9f4d-4983-b7eb-22afe837a36c)
+
 
 # 1.2.4 Domain Story Telling (Smart City Energy Management)
 
