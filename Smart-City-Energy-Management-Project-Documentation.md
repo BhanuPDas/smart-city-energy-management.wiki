@@ -91,7 +91,7 @@ This diagram contains the Bounded Contexts and Context Maps.
 # 1.2.3 Tactical Designs
 
 ![TacticalDesign](https://github.com/user-attachments/assets/d20d162d-b0ac-4ca3-8691-f8107cfdb4d9)
-![Energy Optimization Tactical Design](https://github.com/user-attachments/assets/93045646-9d8d-4967-b1eb-01f3caf0e0aa)
+![Energy Optimization Tactical Design1](https://github.com/user-attachments/assets/c8d6ee5b-782e-4470-b9ee-339e63ad45e9)
 ![user-management-tactical design](https://github.com/user-attachments/assets/acce129a-9c57-4bd2-b35d-a087d04bdac1)
 ![EnergyManagment2](https://github.com/user-attachments/assets/20507d1b-4951-4997-9f7a-abd92ea3b46f)
 ![EnergyAnalysis](https://github.com/user-attachments/assets/e9474286-4f28-41fd-ae42-456e42b1089b)
